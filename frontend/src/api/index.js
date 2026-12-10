@@ -23,7 +23,7 @@ export const categoryApi = {
 }
 
 export const productApi = {
-  list: (categoryId) => api.get('/products', { params: { categoryId } }),
+  list: (categoryId, minPrice, maxPrice) => api.get('/products', { params: { categoryId, minPrice, maxPrice } }),
   getById: (id) => api.get(`/products/${id}`)
 }
 
